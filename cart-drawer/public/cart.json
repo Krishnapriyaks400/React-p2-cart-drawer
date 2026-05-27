@@ -1,0 +1,20 @@
+{
+  "item_count": 3,
+  "total_price": 8500,
+  "items": [
+    {
+      "key": "item-001",
+      "title": "Crème Brûlée Candle",
+      "image": "/image-creme-brulee-tablet.jpg",
+      "quantity": 2,
+      "final_line_price": 5000
+    },
+    {
+      "key": "item-002",
+      "title": "Meringue Diffuser",
+      "image": "/image-meringue-desktop.jpg",
+      "quantity": 1,
+      "final_line_price": 3500
+    }
+  ]
+}
